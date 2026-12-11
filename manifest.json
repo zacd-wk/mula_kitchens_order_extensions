@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "Mula Kitchens 勞動部訂餐輔助工具",
   "short_name": "Mula 訂餐輔助工具",
-  "version": "1.0.0",
-  "description": "專為 Mula Kitchens 勞動部訂餐頁面打造的篩選、跨店比價排序、12 類餐點分類（支援一餐多分類）與收藏擴充功能。",
+  "version": "1.1.0",
+  "description": "專為 Mula Kitchens 勞動部訂餐頁面打造的篩選、跨店比價排序、餐點分類（支援一餐多分類）、收藏與黑名單，以及老虎機式隨機推薦擴充功能。",
   "minimum_chrome_version": "90",
   "icons": {
     "16": "icons/icon16.png",
